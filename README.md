@@ -18,7 +18,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
   <img src="pictures/hunt.gif" alt="The lights fill up orange, turn green, the POOM is lifted, and a red squirrel goes in the book">
 </p>
 
-**Version 1.1** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.2** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## At a glance
 
@@ -34,7 +34,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
 | **32** | hidden treasure chests |
 | **33** | favours to do, for people who really should have sorted it out themselves |
 | **7** | mini-games |
-| **14** | arcade machines, each with one of my own games inside |
+| **13** | arcade machines, each with one of my own games inside |
 | **1** | ferret |
 
 ## How to play
@@ -139,7 +139,7 @@ Here's one small corner of it at full size:
 - **Touch things.** Pianos play. Fridges hum. Cows complain. Around 280 things make a sound of their own.
 - **Look out for Jerry.** He digs up treasures, naps, dances, steals things, and keeps it all in a pile he sleeps on. Give him a scratch.
 - **Play the mini-games:** mini putt, ice fishing, skipping stones, pancake flip, sock toss, a capsule machine, and shooting pucks at a beaver.
-- **Find the arcade machines.** Each one plays one of [my Arduboy games](https://github.com/jaychugstein), or a few courses of [I'M LOSING MY MARBLES](https://github.com/jaychugstein/IM-LOSING-MY-MARBLES), which you play by tilting.
+- **Find the arcade machines.** All 13 play one of [my Arduboy games](https://github.com/jaychugstein), one level or one go each, and remember your best score. Hold **A + B** for a second to stop, then press **B** to leave.
 - **Climb the ranks**, from Porch Sitter to North Keeper. Each one gives you something: faster boots, a better nose for Jerry, a new hat.
 - **Go underground.** It's very dark down there. Somebody lends you a light once you've found enough animals.
 
