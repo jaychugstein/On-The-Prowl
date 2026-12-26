@@ -1,7 +1,7 @@
 # On The Prowl
 
 <p align="center">
-  <img src="pictures/real-title.jpg" alt="On The Prowl's title screen on a real POOM, with its lights glowing orange" width="720">
+  <img src="pictures/title.gif" alt="On The Prowl's title screen on a real POOM, with its lights glowing orange">
 </p>
 
 <p align="center">
