@@ -18,7 +18,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
   <img src="pictures/hunt.gif" alt="The lights fill up orange, turn green, the POOM is lifted, and a red squirrel goes in the book">
 </p>
 
-**Version 1.0** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.1** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## At a glance
 
@@ -29,7 +29,8 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
 | **40** | landmarks and people, including a goose the size of a house |
 | **19** | towns, plus the Back Woods, which are bigger than all of them put together |
 | **204** | rooms to walk into, every one different |
-| **293** | people to talk to. Some of them make sense |
+| **294** | people to talk to. Some of them make sense |
+| **1** | very well groomed dog |
 | **32** | hidden treasure chests |
 | **33** | favours to do, for people who really should have sorted it out themselves |
 | **7** | mini-games |
@@ -129,7 +130,12 @@ Here's one small corner of it at full size:
   <img src="pictures/more.png" alt="Meeting an explorer, a living room, a dark cave, ice fishing, mini putt and shooting pucks at a beaver">
 </p>
 
+<p align="center">
+  <img src="pictures/val-and-norman.png" alt="Val and Norman by Jay's gate: Val says hello to Jay, calls Jerry her baby, gives Jay a toque with a heart on it and gives Jerry a chicken treat" width="640">
+</p>
+
 - **Talk to people.** They have opinions. Some want a favour, some will swap you something, and some just want to tell you about their sock.
+- **Say hi to Val and Norman.** Jay's mom and her dog are by his front gate. She has something for you, a treat for Jerry, and something kind to say every time.
 - **Touch things.** Pianos play. Fridges hum. Cows complain. Around 280 things make a sound of their own.
 - **Look out for Jerry.** He digs up treasures, naps, dances, steals things, and keeps it all in a pile he sleeps on. Give him a scratch.
 - **Play the mini-games:** mini putt, ice fishing, skipping stones, pancake flip, sock toss, a capsule machine, and shooting pucks at a beaver.
