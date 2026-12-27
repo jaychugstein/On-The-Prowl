@@ -18,7 +18,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
   <img src="pictures/hunt.gif" alt="The lights fill up orange, turn green, the POOM is lifted, and a red squirrel goes in the book">
 </p>
 
-**Version 1.2** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.2.2** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## At a glance
 

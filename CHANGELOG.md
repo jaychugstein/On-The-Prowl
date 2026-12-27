@@ -1,5 +1,14 @@
 # What's new
 
+## 1.2.2
+- Put the POOM down after a new find and you go straight to its facts page, the same as pressing A. B still skips it.
+- Taking a photo of something already in your book? Your old photo is picked first, so putting the POOM down keeps it. Pick NEW to swap.
+- The wild columbine moved a little way from the great horned owl, so each one has its own spot.
+- The opossum, dock spider and tulip tree facts now say Borea.
+- The sticker on the side of an arcade machine fits on its own screen.
+- The book's NOT FOUND YET page keeps its label clear of the frame, and the first photos say IT'S TRUE COLOURS!
+- Your save carries over.
+
 ## 1.2
 - The arcade machines are now quick: one level or one go each.
 - Hold A + B on any machine to pause. Then A keeps playing and B leaves.
