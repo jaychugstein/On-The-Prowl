@@ -18,7 +18,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
   <img src="pictures/hunt.gif" alt="The lights fill up orange, turn green, the POOM is lifted, and a red squirrel goes in the book">
 </p>
 
-**Version 1.2.2** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.2.3** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## At a glance
 
@@ -53,7 +53,7 @@ Then go and show somebody. People with a **?** over their head doubt one animal 
 | **A** (the outer button) | Talk, look at things, open things, yes |
 | **B** (the inner button) | Your menu: map, book, backpack, favours, you, and sound. Also: go back |
 | **A twice, on a green spot** | Opens the camera without lifting |
-| **Hold Left + A + B for 2 seconds** | Save and leave, from anywhere |
+| **Press Left + A + B together and hold for 2 seconds** | Save and leave, from anywhere |
 
 **It works however you sit.** Upright, slouched, on your side, or changing your mind halfway. There's nothing to calibrate: it keeps up with how you're holding it.
 

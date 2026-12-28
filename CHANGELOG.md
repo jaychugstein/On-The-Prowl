@@ -1,5 +1,13 @@
 # What's new
 
+## 1.2.3
+- Holding Left to steer while you hold A + B to pause an arcade machine no longer closes the game. To save and leave, press Left + A + B together and hold.
+- The backpack, the mini-game list and the book's chapter list sit clear of the screen's edge.
+- The wolf and the massasauga rattler now say where you'll really find them.
+- The huge chair's hint names Butterfly Point, where it is.
+- The empty corner behind the fish and chips counter and the one beside the hermit's stove have something in them now.
+- Your save carries over.
+
 ## 1.2.2
 - Put the POOM down after a new find and you go straight to its facts page, the same as pressing A. B still skips it.
 - Taking a photo of something already in your book? Your old photo is picked first, so putting the POOM down keeps it. Pick NEW to swap.
