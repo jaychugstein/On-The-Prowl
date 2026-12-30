@@ -1,5 +1,12 @@
 # What's new
 
+## 1.2.4
+- Each animal, plant and sight goes in your book once. After you've got it, its spot goes quiet: no more pink lights, and lifting the POOM there does nothing.
+- People in town walk slower and stand still longer.
+- Dad has moved away. He's gone from every town and house, so 47 people need convincing now.
+- Smoother on the POOM. Standing still takes far less work, and the little pauses from saving and from people deciding where to go next are gone.
+- Your save carries over.
+
 ## 1.2.3
 - Holding Left to steer while you hold A + B to pause an arcade machine no longer closes the game. To save and leave, press Left + A + B together and hold.
 - The backpack, the mini-game list and the book's chapter list sit clear of the screen's edge.

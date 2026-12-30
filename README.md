@@ -18,7 +18,7 @@ The lights lead you there. Then you lift the POOM like a real camera, turn to fi
   <img src="pictures/hunt.gif" alt="The lights fill up orange, turn green, the POOM is lifted, and a red squirrel goes in the book">
 </p>
 
-**Version 1.2.3** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.2.4** · [How to play](#how-to-play) · [The lights](#the-lights) · [What's out there](#whats-out-there) · [The map](#the-map) · [More to do](#more-to-do) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## At a glance
 
@@ -62,23 +62,21 @@ Then go and show somebody. People with a **?** over their head doubt one animal 
 The POOM's nine lights are how the game talks to you. You can find everything by watching them.
 
 <p align="center">
-  <img src="pictures/lights.png" alt="Orange: an animal. Blue: a landmark, person or plant. Green: lift the POOM. Pink: you already have this one" width="760">
+  <img src="pictures/lights.png" alt="Orange: an animal. Blue: a landmark, person or plant. Green: lift the POOM" width="760">
 </p>
 
 - **Orange**, by your left thumb: an animal. They warm to gold and beat faster as you get close.
 - **Blue**, by A: a landmark, a person or a special plant.
 - **Green**, everywhere: you're on the spot. Lift!
-- **Pink**, by A: you've already got a photo from here.
 - **Purple**: that's not in any field guide. Good luck.
 
 After every scan, the lights turn the real colours of whatever you just found.
 
 <p align="center">
-  <img src="pictures/real-green.jpg" alt="A real POOM glowing green: time to lift" width="49%">
-  <img src="pictures/real-pink.jpg" alt="A real POOM glowing pink: this one is already in the book" width="49%">
+  <img src="pictures/real-green.jpg" alt="A real POOM glowing green: time to lift" width="60%">
 </p>
 
-<p align="center"><i>On a real POOM: green means lift. Pink means you've been here before.</i></p>
+<p align="center"><i>On a real POOM: green means lift.</i></p>
 
 ## What's out there
 
@@ -169,6 +167,8 @@ To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT G
 **Does it save?** By itself, after every find. You'll see SAVED in the corner. Your progress is on the SD card, in `jaychugstein/saves`, so updating the game or the POOM doesn't lose it. Leave the card in while you play.
 
 **I lift it and nothing happens.** Wait until everything is green, and stop walking. Any clear move counts. If you'd rather not lift it, press **A** twice on the green spot.
+
+**Can I take a second photo of something?** No. Each animal, plant and sight goes in your book once. After that its spot goes quiet, so you can walk on.
 
 **The camera is pointing the wrong way.** Follow the side that's lit up. The animal can be a little to either side, or a little high or low.
 
